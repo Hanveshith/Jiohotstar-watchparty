@@ -1,0 +1,5 @@
+{
+  "name": "JioHotstar Watch Party Extension",
+  "description": "A Chrome Extension and backend for real-time IPL watch parties on JioHotstar with chat and reactions.",
+  "requestFramePermissions": []
+}
